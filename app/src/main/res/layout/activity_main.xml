@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/celadon"
+    android:padding="24dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/encouragementText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/msg_focus"
+        android:textSize="20sp"
+        android:textColor="@color/twilight_indigo"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintBottom_toTopOf="@id/inputLayout"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"/>
+
+    <LinearLayout
+        android:id="@+id/inputLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"
+        app:layout_constraintBottom_toTopOf="@id/timerText"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/encouragementText">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Minutes:"
+            android:textSize="18sp"
+            android:textColor="@color/twilight_indigo"
+            android:layout_marginEnd="8dp"/>
+
+        <EditText
+            android:id="@+id/minutesInput"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:text="25"
+            android:inputType="number"
+            android:textSize="18sp"
+            android:textAlignment="center"
+            android:background="@drawable/input_rounded"
+            android:padding="8dp"
+            android:textColor="@color/twilight_indigo"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/timerText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/timer_default"
+        android:textSize="72sp"
+        android:textColor="@color/raspberry_red"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginBottom="32dp"
+        app:layout_constraintTop_toBottomOf="@id/inputLayout"
+        app:layout_constraintBottom_toTopOf="@id/startBtn"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"/>
+
+    <Button
+        android:id="@+id/startBtn"
+        android:layout_width="200dp"
+        android:layout_height="60dp"
+        android:text="@string/btn_start"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="@drawable/button_start"
+        android:textColor="@color/white"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintTop_toBottomOf="@id/timerText"
+        app:layout_constraintBottom_toTopOf="@id/resetBtn"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <Button
+        android:id="@+id/resetBtn"
+        android:layout_width="200dp"
+        android:layout_height="60dp"
+        android:text="Reset ⟲"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="@drawable/button_reset"
+        android:textColor="@color/lime_cream"
+        app:layout_constraintTop_toBottomOf="@id/startBtn"
+        app:layout_constraintBottom_toTopOf="@id/stopMusicBtn"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+    <Button
+        android:id="@+id/stopMusicBtn"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:text="Stop Music 🔇"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:background="@drawable/button_stop_music"
+        android:textColor="@color/lime_cream"
+        android:visibility="gone"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/resetBtn"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

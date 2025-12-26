@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Timochi ⏰</string>
+    <string name="timer_default">25:00</string>
+    <string name="btn_start">Let\'s Focus! 🌸</string>
+    <string name="btn_stop">Take a Break 🍃</string>
+    <string name="msg_focus">You can do this! ✨</string>
+    <string name="msg_done">00:00</string>
+    <string name="msg_break">Time for a break! 🍃</string>
+    <string name="msg_complete">Amazing work! 🎉</string>
+</resources>

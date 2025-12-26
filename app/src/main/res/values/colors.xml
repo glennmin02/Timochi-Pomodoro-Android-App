@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="raspberry_red">#D81E5B</color>
+    <color name="twilight_indigo">#23395B</color>
+    <color name="lime_cream">#FFFD98</color>
+    <color name="mint_leaf">#59C9A5</color>
+    <color name="celadon">#B9E3C6</color>
+</resources>
